@@ -459,6 +459,7 @@
             }
         });
 
+        
         document.getElementById('btnDecrypt').addEventListener('click', async () => {
             const password = document.getElementById('masterKey').value;
             const hexCipher = document.getElementById('decryptInput').value.trim();
@@ -583,7 +584,7 @@
                     ACTIVE_SALT = null; 
                     getOrCreateSalt(); 
                     checkAdminSetupState(); 
-
+                    
                     document.getElementById('adminStatus').className = "status-message status-success";
                     document.getElementById('adminStatus').innerText = "SUCCESS: Backup loaded! Type your old admin password to unlock data.";
                 } catch (err) {
